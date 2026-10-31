@@ -162,7 +162,8 @@ rubiconproject.com, 24600, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 20014, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 28169, RESELLER, 0bfd66d529a55807
 conversantmedia.com, 41024, RESELLER, 03113cd04947736d
-
+start.io, 131192070, RESELLER
+monetrix.ai, 10761, RESELLER
 
 inmobi.com, cf88fd79b58c4693884949407eaff5eb, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
